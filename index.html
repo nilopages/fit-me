@@ -60,6 +60,10 @@
   .glabel{margin:0;font-size:16px;font-weight:600;color:var(--ink);display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
   .glabel .lat{font-size:13px;font-weight:500;color:var(--ink-2)}
 
+  /* photos */
+  .photos{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .photos img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:12px;display:block;background:var(--soft)}
+
   /* prices band */
   .band{background:var(--soft);border:1px solid var(--soft);border-radius:16px;padding:20px 18px;display:flex;flex-direction:column;gap:12px}
   @media (min-width:768px){ .band{padding:24px} }
@@ -126,8 +130,17 @@
 
   <section class="group">
     <h2 class="glabel"><span dir="rtl" lang="ar">الصور</span><span class="lat">· Photos</span></h2>
-    <p class="ar" dir="rtl" lang="ar">الحساب لا ينشر رابط موقع إلكتروني، فلم نضع صوراً هنا. أي صور في هذه الصفحة تأتي من عندهم.</p>
-    <p class="en">The account publishes no website link, so there are no photos here. Any photos on this page would come from them.</p>
+    <p class="ar" dir="rtl" lang="ar">الصور من حساب النادي نفسه على إنستجرام، من منشور لجدول التمارين نشره في ديسمبر. لا نضع صوراً من أي مكان آخر.</p>
+    <p class="en">The photos are from the gym own Instagram account, from a training post it published in December. Nothing here comes from anywhere else.</p>
+  </section>
+
+  <section class="photos">
+      <img src="photos/press-barbell.jpg" alt="Barbell bench press" width="600" height="600" loading="lazy">
+      <img src="photos/press-incline.jpg" alt="Incline dumbbell press" width="600" height="600" loading="lazy">
+      <img src="photos/fly-machine.jpg" alt="Machine chest fly" width="600" height="600" loading="lazy">
+      <img src="photos/triceps-cable.jpg" alt="Cable triceps extension" width="600" height="600" loading="lazy">
+      <img src="photos/triceps-overhead.jpg" alt="Overhead triceps extension" width="600" height="600" loading="lazy">
+      <img src="photos/triceps-kickback.jpg" alt="Cable triceps kickback" width="600" height="600" loading="lazy">
   </section>
 
   <div class="band">
