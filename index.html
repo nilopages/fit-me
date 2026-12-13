@@ -91,10 +91,7 @@
 
   /* photo mosaic */
   .fm-mosaic{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-  .fm-mosaic img{width:100%;height:auto;display:block;object-fit:cover;border-radius:18px}
-  .fm-mosaic .fm-wide{grid-column:1 / -1;aspect-ratio:16 / 11}
-  .fm-mosaic .fm-tall{aspect-ratio:4 / 5}
-  .fm-mosaic .fm-sq{aspect-ratio:1}
+  .fm-mosaic img{width:100%;height:auto;aspect-ratio:1;display:block;object-fit:cover;border-radius:18px}
 
   .fm-cap{margin:0;font-size:12px;line-height:1.7;color:#8A6A7C}
   .fm-cap-ar{font-size:13px}
@@ -139,7 +136,6 @@
 
   @media (min-width:768px){
     .fm-mosaic{grid-template-columns:repeat(3,1fr)}
-    .fm-mosaic .fm-wide{grid-column:1 / -1;aspect-ratio:21 / 9}
     .fm-cover img{aspect-ratio:16 / 9}
     .fm-btn{width:auto}
   }
@@ -181,11 +177,11 @@
   <section class="fm-sec">
     <p class="fm-label"><bdi dir="rtl" lang="ar">الصور</bdi><span>Photos</span></p>
     <div class="fm-mosaic">
-      <img class="fm-wide" src="photos/press-barbell.jpg" alt="Barbell bench press" width="700" height="700" loading="lazy">
-      <img class="fm-tall" src="photos/press-incline.jpg" alt="Incline dumbbell press" width="700" height="700" loading="lazy">
-      <img class="fm-tall" src="photos/triceps-cable.jpg" alt="Cable triceps extension" width="700" height="700" loading="lazy">
-      <img class="fm-sq" src="photos/triceps-overhead.jpg" alt="Overhead triceps extension" width="700" height="700" loading="lazy">
-      <img class="fm-sq" src="photos/triceps-kickback.jpg" alt="Cable triceps kickback" width="700" height="700" loading="lazy">
+      <img src="photos/press-barbell.jpg" alt="Barbell bench press" width="700" height="700" loading="lazy">
+      <img src="photos/press-incline.jpg" alt="Incline dumbbell press" width="700" height="700" loading="lazy">
+      <img src="photos/triceps-cable.jpg" alt="Cable triceps extension" width="700" height="700" loading="lazy">
+      <img src="photos/triceps-overhead.jpg" alt="Overhead triceps extension" width="700" height="700" loading="lazy">
+      <img src="photos/triceps-kickback.jpg" alt="Cable triceps kickback" width="700" height="700" loading="lazy">
     </div>
     <p class="fm-cap fm-cap-ar" dir="rtl" lang="ar">الصور من حساب النادي نفسه على إنستجرام، من منشور لجدول التمارين نشره في ديسمبر. لا نضع صوراً من أي مكان آخر.</p>
     <p class="fm-cap">The photos are from the gym's own Instagram account, from a training post it published in December. Nothing here comes from anywhere else.</p>
